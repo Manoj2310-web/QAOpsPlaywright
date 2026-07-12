@@ -92,7 +92,7 @@ test('CHild Window Handling', async({browser}) =>{
     const page2 = context.waitForEvent('page');
 });
 
-test.only('Client App Login', async({page})=>{
+test('Client App Login', async({page})=>{
 
     const email = 'manojgedia94@gmail.com';
     const productName = 'ZARA COAT 3';
@@ -125,7 +125,7 @@ test.only('Client App Login', async({page})=>{
     await expect(bool).toBeTruthy();
     await page.locator("text=Checkout").click();
 
-    await page.locator("input.input.txt").first().fill("123");
+    await page.locator("div input.input.txt").first().fill("123");
     await page.locator(".field input.txt").first().fill("Manoj Gedia");
    // await page.locator(".input txt ng-untouched ng-pristine ng-valid").fill("Rahulshettyacademy");
     await page.locator("[placeholder*=Country]").pressSequentially("ind");
